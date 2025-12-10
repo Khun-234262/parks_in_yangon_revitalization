@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8f2;
+    padding: 30px;
+}
+
+.title {
+    text-align: center;
+    color: #2f5d34;
+    margin-bottom: 30px;
+    font-size: 36px;
+}
+
+.tabs {
+    width: 90%;
+    margin: auto;
+}
+
+/* Hide radio buttons */
+.tabs input[type="radio"] {
+    display: none;
+}
+
+/* Tab Labels */
+.tabs label {
+    padding: 12px 18px;
+    background: #cfe8cf;
+    border-radius: 8px 8px 0 0;
+    margin-right: 5px;
+
+    display: inline-block;
+    font-weight: bold;
+
+}
+
+.tabs label:hover {
+    background: #b7ddb8;
+}
+
+/* Content Boxes */
+.content {
+    background: white;
+    padding: 25px;
+    border-radius: 0 10px 10px 10px;
+    display: none;
+    border: 2px solid #c3d9c4;
+}
+
+/* Show content when tab selected */
+#tab1:checked ~ #content1,
+#tab2:checked ~ #content2,
+#tab3:checked ~ #content3,
+#tab4:checked ~ #content4,
+#tab5:checked ~ #content5 {
+    display: block;
+}
+
+h2 {
+    color: #2f5d34;
+}
+
+h3 {
+    color: #4a7f54;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+@media screen and (max-width: 900px) {
+    .tabs label {
+        display: block;
+        width: 100%;
+        margin-bottom: 5px;
+        border-radius: 8px;
+        text-align: center;
+    }
+
+    .tabs {
+        width: 100%;
+    }
+
+    .content {
+        border-radius: 10px;
+    }
+}
+
