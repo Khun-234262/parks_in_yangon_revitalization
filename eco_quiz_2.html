@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Park Adventure Quiz — Yangon Parks</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="eco_quiz.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <h1>Park Adventure Quiz</h1>
+    <p>Explore the park and click a hotspot to answer a question — test your eco-knowledge!</p>
+    <h5>Click the hotspot to take the quiz.</h5>
+  </header>
+
+  <main class="map-wrap">
+    <!-- map image -->
+    <img src="image2/parkmap.png" alt="Cartoon park map" class="park-map">
+
+    <!-- HOTSPOT 1 - Tree (Q1) -->
+    <div class="hotspot" style="top:10%; left:25%;">
+      <input type="checkbox" id="toggle1" class="toggle">
+      <label class="dot" for="toggle1"></label>
+
+      <div class="card">
+        <div class="card-inner">
+          <!-- front -->
+          <div class="card-front">
+            <h3>Tree Zone — Q1</h3>
+            <p class="qtext">Which action helps trees stay healthy in parks?</p>
+
+            <div class="options">
+              <input type="radio" id="q1a" name="q1">
+              <label for="q1a">A. Carve names in the bark</label>
+              <span class="feedback wrong">Try again — harming bark damages trees.</span>
+
+              <input type="radio" id="q1b" name="q1">
+              <label for="q1b">B. Water the tree base gently</label>
+              <span class="feedback correct">Correct — watering and protecting roots helps growth.</span>
+
+              <input type="radio" id="q1c" name="q1">
+              <label for="q1c">C. Pull leaves from branches</label>
+              <span class="feedback wrong">Try again — removing leaves stresses the tree.</span>
+            </div>
+
+            <p class="hint">Tip: Keep soil loose and water young trees in dry months.</p>
+          </div>
+
+          <!-- back (explanation + close) -->
+          <div class="card-back">
+            <h3>Why it matters</h3>
+            <p>Water and root protection let trees cool the park, provide shade and support wildlife.</p>
+            <label for="toggle1" class="close-btn">Close ✕</label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HOTSPOT 2 - Recycle bin (Q2) -->
+    <div class="hotspot" style="top:85%; left:40%;">
+      <input type="checkbox" id="toggle2" class="toggle">
+      <label class="dot" for="toggle2"></label>
+
+      <div class="card">
+        <div class="card-inner">
+          <div class="card-front">
+            <h3>Recycle Zone — Q2</h3>
+            <p class="qtext">Where should plastic bottles be thrown?</p>
+
+            <div class="options">
+              <input type="radio" id="q2a" name="q2">
+              <label for="q2a">A. In the recycling bin</label>
+              <span class="feedback correct">Correct — plastics should go to recycling.</span>
+
+              <input type="radio" id="q2b" name="q2">
+              <label for="q2b">B. Leave on the bench</label>
+              <span class="feedback wrong">Try again — leaving trash harms the park.</span>
+
+              <input type="radio" id="q2c" name="q2">
+              <label for="q2c">C. Throw into the lake</label>
+              <span class="feedback wrong">Try again — never throw trash in water.</span>
+            </div>
+
+            <p class="hint">Tip: Look for the green recycle icon when you visit.</p>
+          </div>
+
+          <div class="card-back">
+            <h3>Why recycling helps</h3>
+            <p>Recycling keeps plastics out of nature and allows materials to be reused.</p>
+            <label for="toggle2" class="close-btn">Close ✕</label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HOTSPOT 3 - Pond (Q3) -->
+    <div class="hotspot" style="top:45%; left:28%;">
+      <input type="checkbox" id="toggle3" class="toggle">
+      <label class="dot" for="toggle3"></label>
+
+      <div class="card">
+        <div class="card-inner">
+          <div class="card-front">
+            <h3>Pond Zone — Q3</h3>
+            <p class="qtext">Why should ponds be kept clean?</p>
+
+            <div class="options">
+              <input type="radio" id="q3a" name="q3">
+              <label for="q3a">A. To protect fish and birds</label>
+              <span class="feedback correct">Correct — clean water supports aquatic life.</span>
+
+              <input type="radio" id="q3b" name="q3">
+              <label for="q3b">B. So people can fish anytime</label>
+              <span class="feedback wrong">Try again — not all parks allow fishing.</span>
+
+              <input type="radio" id="q3c" name="q3">
+              <label for="q3c">C. To make the water taste better</label>
+              <span class="feedback wrong">Try again — this isn't why ponds are preserved.</span>
+            </div>
+
+            <p class="hint">Tip: Don’t feed wildlife — leftover food harms water quality.</p>
+          </div>
+
+          <div class="card-back">
+            <h3>Why water quality matters</h3>
+            <p>Healthy ponds support biodiversity and provide pleasant park views for everyone.</p>
+            <label for="toggle3" class="close-btn">Close ✕</label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HOTSPOT 4 - Bench area (Q4) -->
+    <div class="hotspot" style="top:18%; left:8%;">
+      <input type="checkbox" id="toggle4" class="toggle">
+      <label class="dot" for="toggle4"></label>
+
+      <div class="card">
+        <div class="card-inner">
+          <div class="card-front">
+            <h3>Bench Area — Q4</h3>
+            <p class="qtext">What should you do when you see a broken bench?</p>
+
+            <div class="options">
+              <input type="radio" id="q4a" name="q4">
+              <label for="q4a">A. Report to park staff</label>
+              <span class="feedback correct">Correct — reporting helps staff fix hazards.</span>
+
+              <input type="radio" id="q4b" name="q4">
+              <label for="q4b">B. Sit on it anyway</label>
+              <span class="feedback wrong">Try again — unsafe to use broken furniture.</span>
+
+              <input type="radio" id="q4c" name="q4">
+              <label for="q4c">C. Break more pieces</label>
+              <span class="feedback wrong">Try again — never damage park property.</span>
+            </div>
+
+            <p class="hint">Tip: Many parks have contact info posted at entrances.</p>
+          </div>
+
+          <div class="card-back">
+            <h3>Why reporting matters</h3>
+            <p>Quick reports help keep parks safe and enjoyable for everyone.</p>
+            <label for="toggle4" class="close-btn">Close ✕</label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HOTSPOT 5 - Path area (Q5) -->
+    <div class="hotspot" style="top:42%; left:68%;">
+      <input type="checkbox" id="toggle5" class="toggle">
+      <label class="dot" for="toggle5"></label>
+
+      <div class="card">
+        <div class="card-inner">
+          <div class="card-front">
+            <h3>Path Zone — Q5</h3>
+            <p class="qtext">Which is the best travel option to reduce pollution to the park?</p>
+
+            <div class="options">
+              <input type="radio" id="q5a" name="q5">
+              <label for="q5a">A. Drive a car for short trips</label>
+              <span class="feedback wrong">Try again — cars increase pollution.</span>
+
+              <input type="radio" id="q5b" name="q5">
+              <label for="q5b">B. Bike or walk</label>
+              <span class="feedback correct">Correct — walking or biking reduces pollution.</span>
+
+              <input type="radio" id="q5c" name="q5">
+              <label for="q5c">C. Drive an old bus</label>
+              <span class="feedback wrong">Try again — older engines pollute more.</span>
+            </div>
+
+            <p class="hint">Tip: Encourage friends to cycle or walk to the park!</p>
+          </div>
+
+          <div class="card-back">
+            <h3>How this helps</h3>
+            <p>Less vehicle traffic keeps the air cleaner and makes parks more pleasant.</p>
+            <label for="toggle5" class="close-btn">Close ✕</label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HOTSPOT 6 - Garden (Q6) -->
+    <div class="hotspot" style="top:80%; left:55%;">
+      <input type="checkbox" id="toggle6" class="toggle">
+      <label class="dot" for="toggle6"></label>
+
+      <div class="card">
+        <div class="card-inner">
+          <div class="card-front">
+            <h3>Garden Zone — Q6</h3>
+            <p class="qtext">Why are native plants important in parks?</p>
+
+            <div class="options">
+              <input type="radio" id="q6a" name="q6">
+              <label for="q6a">A. They need more water than exotic plants</label>
+              <span class="feedback wrong">Try again — native plants usually need less water.</span>
+
+              <input type="radio" id="q6b" name="q6">
+              <label for="q6b">B. They attract local insects and wildlife</label>
+              <span class="feedback correct">Correct — they support local biodiversity.</span>
+
+              <input type="radio" id="q6c" name="q6">
+              <label for="q6c">C. They disappear in winter</label>
+              <span class="feedback wrong">Try again — this is not true for many native species.</span>
+            </div>
+
+            <p class="hint">Tip: Native plants are often easier to care for.</p>
+          </div>
+
+          <div class="card-back">
+            <h3>Native Benefits</h3>
+            <p>Native plants provide food and shelter for local wildlife and use less water.</p>
+            <label for="toggle6" class="close-btn">Close ✕</label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HOTSPOT 7 - Compost area (Q7) -->
+    <div class="hotspot" style="top:85%; left:35%;">
+      <input type="checkbox" id="toggle7" class="toggle">
+      <label class="dot" for="toggle7"></label>
+
+      <div class="card">
+        <div class="card-inner">
+          <div class="card-front">
+            <h3>Compost Zone — Q7</h3>
+            <p class="qtext">What should be done with park food waste?</p>
+
+            <div class="options">
+              <input type="radio" id="q7a" name="q7">
+              <label for="q7a">A. Throw in regular trash</label>
+              <span class="feedback wrong">Try again — composting is better.</span>
+
+              <input type="radio" id="q7b" name="q7">
+              <label for="q7b">B. Compost it to enrich soil</label>
+              <span class="feedback correct">Correct — compost returns nutrients to the soil.</span>
+
+              <input type="radio" id="q7c" name="q7">
+              <label for="q7c">C. Feed all leftovers to ducks</label>
+              <span class="feedback wrong">Try again — feeding wildlife can harm them.</span>
+            </div>
+
+            <p class="hint">Tip: Compost bins turn waste into healthy soil for gardens.</p>
+          </div>
+
+          <div class="card-back">
+            <h3>Composting helps</h3>
+            <p>Compost reduces landfill waste and improves soil health for plants.</p>
+            <label for="toggle7" class="close-btn">Close ✕</label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- HOTSPOT 8 - bird (Q8) -->
+    <div class="hotspot" style="top:50%; left:80%;">
+      <input type="checkbox" id="toggle8" class="toggle">
+      <label class="dot" for="toggle8"></label>
+
+      <div class="card">
+        <div class="card-inner">
+          <div class="card-front">
+            <h3>Birds — Q8</h3>
+            <p class="qtext">Why should we not disturb bird nests?</p>
+
+            <div class="options">
+              <input type="radio" id="q8a" name="q8">
+              <label for="q8a">A. It helps baby birds survive</label>
+              <span class="feedback correct">Correct — nests are important for baby birds.</span>
+
+              <input type="radio" id="q8b" name="q8">
+              <label for="q8b">B. Because nests are ugly</label>
+              <span class="feedback wrong">Try again — aesthetic isn't a reason to disturb them.</span>
+
+              <input type="radio" id="q8c" name="q8">
+              <label for="q8c">C. So people can take pictures close up</label>
+              <span class="feedback wrong">Try again — disturbing wildlife for photos is harmful.</span>
+            </div>
+
+            <p class="hint">Tip: Keep distance and enjoy wildlife quietly.</p>
+          </div>
+
+          <div class="card-back">
+            <h3>Protecting wildlife</h3>
+            <p>Respecting nests helps species survive and keeps the park's ecosystem healthy.</p>
+            <label for="toggle8" class="close-btn">Close ✕</label>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+
+</body>
+</html>
